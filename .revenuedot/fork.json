@@ -2,7 +2,7 @@
   "note": "Fork of RevenueCat's MIT SDK, maintained by RevenueDot, not affiliated with RevenueCat.",
   "pipeline": "https://github.com/revenuedot/revenuedot/tree/main/scripts/forks",
   "rules": "scripts/forks/rules/cordova-plugin-purchases.json",
-  "rulesSha256": "181917824455d45a2b389a8e30829de5a444db3a59d2a162c8b0de89959924e7",
+  "rulesSha256": "e1e86597c209a278e9974ac523522f0d37d6e823b11a61d5c391a69f3ba4b9dc",
   "upstream": {
     "repo": "https://github.com/RevenueCat/cordova-plugin-purchases",
     "mergeBase": "d0cfbc50e4e8a04c549f0d17b3a24cd983234b07"
